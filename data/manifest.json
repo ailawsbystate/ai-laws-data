@@ -1,11 +1,11 @@
 {
   "source": "https://www.ailawsbystate.com/press/embeds",
-  "as_of": "2026-11-23",
-  "fetched_at": "2026-11-23T22:39:34Z",
-  "laws": 532,
+  "as_of": "2026-11-30",
+  "fetched_at": "2026-12-01T00:05:23Z",
+  "laws": 533,
   "totals": {
-    "all": 532,
-    "states_dc": 522,
+    "all": 533,
+    "states_dc": 523,
     "federal": 10,
     "other": 0,
     "states_with": 49,
@@ -16,10 +16,10 @@
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "AI Laws by State (ailawsbystate.com)"
   },
-  "fingerprint": "9020f65594537e1af77624d63b87913779175c927220fe5e22aeafdc0c83b5af",
+  "fingerprint": "bd0b6de4d45602f559df0521d9b1df10446fe72cb15e2cde3351c8311d3bc8e2",
   "sha256": {
-    "ai-laws.csv": "c0ec83b69579ddea119c8f352243dbfbc6dddfc95709749364beaf2b5ddbfd56",
-    "ai-laws-by-state.csv": "f77ec427cc9514638121612fbf1657d88c2aa9361a7b1a92a07236ed15a62734",
-    "ai-laws.json": "5f331ce3721c11b86bfe44180b5eac8b7b68912af82e080fa9362da614ec4f45"
+    "ai-laws.csv": "c745a9c09bddace45a94399cee7a2ee1a6c72c23862e0c78dea6d1c4c8cf6859",
+    "ai-laws-by-state.csv": "abf2237ef0212369e62aa13c9042c669ac8900fb6bd147f1f9f9a3f36fc5c760",
+    "ai-laws.json": "37649ef874b68a2da912d6b317ef70dbb5f7f7fe3757d4e2b7a9b9cde7540122"
   }
 }
